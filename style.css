@@ -131,8 +131,13 @@ h2 {
 }
 
 .card-container img {
-  width: 200px;
-  padding-bottom: 5px;
+  width: 190px;
+  padding: 5px;
+  object-fit: contain;
+  height: 203px;
+  background: #d8cfc8;
+  object-position: top;
+  margin-bottom: 5px;
 }
 
 #past-events {
